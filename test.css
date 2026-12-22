@@ -1,9 +1,10 @@
-<input name=hi>
 <style>
-input[value="hi"] {
-   --value: url(/collectData?value=1337);
+input[value^="a"] {
+  --starts-with-a:url(/startsWithA);
 }
-input {
-   background:var(--value,none);
+input{
+   background: var(--starts-with-a,none);
 }
 </style>
+<input value=abc>
+<input value=def>
