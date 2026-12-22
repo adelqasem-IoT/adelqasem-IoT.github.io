@@ -1,6 +1,6 @@
-<input value=1337>
+<input name=hi>
 <style>
-input[value="1337"] {
+input[value="hi"] {
    --value: url(/collectData?value=1337);
 }
 input {
