@@ -1,10 +1,5 @@
 <style>
-input[value^="a"] {
-  --starts-with-a:url(/startsWithA);
-}
-input{
-   background: var(--starts-with-a,none);
+html:has(input[name^="c"])) {
+  background:url(/m);
 }
 </style>
-<input value=abc>
-<input value=def>
